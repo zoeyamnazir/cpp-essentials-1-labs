@@ -2,13 +2,13 @@
 
 Welcome to my repository of completed lab exercises and programming challenges from the **Cisco Networking Academy / OpenEDG C++ Essentials 1** course. This repository tracks my progress in mastering fundamental C++ syntax, memory management, and procedural programming.
 
-## 🛠️ Skills & Concepts Covered
+##  Skills & Concepts Covered
 * **Data Types & Operators:** Primitive types, type casting, bitwise operators, and I/O formatting (`cin` / `cout`).
 * **Control Flow:** Conditional branching (`if-else`, `switch`) and iteration (`for`, `while`, `do-while`).
 * **Arrays & Pointers:** 1D/2D arrays, pointer arithmetic, references, and dynamic memory allocation (`new` / `delete`).
 * **Functions & Strings:** Function overloading, default parameters, pass-by-value vs. pass-by-reference, and `std::string` manipulation.
 
-## 📂 Repository Structure
+##  Repository Structure
 
 | Module | Topic | Key Labs & Highlights |
 | :--- | :--- | :--- |
@@ -19,26 +19,6 @@ Welcome to my repository of completed lab exercises and programming challenges f
 
 *(Note: Click any module link above to view the individual `.cpp` source files.)*
 
-## 🚀 How to Compile and Run
-
-You can compile and run any lab locally using a standard C++ compiler like **GCC (`g++`)** or **Clang**.
-
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com
-   cd YOUR-REPO-NAME
-   ```
-
-2. **Navigate to a module folder and compile a file:**
-   ```bash
-   cd Module_1_Basics
-   g++ -Wall -std=c++17 1_2_1_first_program.cpp -o program
-   ```
-
-3. **Run the executable:**
-   * **Linux / macOS:** `./program`
-   * **Windows:** `program.exe`
-
-## 📜 Course Certification
+## Course Certification
 * **Course:** C++ Essentials 1 (OpenEDG C++ Institute / Cisco Networking Academy)
 * **Status:** In Progress *(Update to "Completed" once finished)*
